@@ -1,0 +1,5 @@
+# Input data (too large for GitHub)
+/data/input/**/*.xml
+
+# Generated files
+/data/output/
